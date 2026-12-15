@@ -194,7 +194,7 @@ flags), deterministic seeded runs, Python standard library only.
 
 ### Links (fill in before submitting)
 ```
-GitHub repo: <paste repo URL>
+GitHub repo: https://github.com/MasIndra1986/tausim-bittensor
 Demo video: <paste video URL>
 ```
 

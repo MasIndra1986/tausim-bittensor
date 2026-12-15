@@ -1,0 +1,703 @@
+{
+  "tool": "TauSim",
+  "version": "0.1.0",
+  "config": {
+    "miners": 32,
+    "validators": 16,
+    "epochs": 24,
+    "kappa": 0.5,
+    "beta": 0.1,
+    "attacker_stake": 0.2,
+    "noise": 0.08,
+    "seed": 42,
+    "scenario": "collusion"
+  },
+  "model_scope": "Simplified local Yuma model (kappa-median, clipping, rank/incentive, trust, dividend proxy). Not a Subtensor replica; no chain/wallet access.",
+  "population": {
+    "miners": [
+      {
+        "uid": 0,
+        "quality": 0.08,
+        "cost": 0.914,
+        "attacker": true,
+        "sybil_of": null
+      },
+      {
+        "uid": 1,
+        "quality": 0.6488,
+        "cost": 0.604,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 2,
+        "quality": 0.092,
+        "cost": 0.376,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 3,
+        "quality": 0.949,
+        "cost": 0.759,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 4,
+        "quality": 0.7063,
+        "cost": 0.878,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 5,
+        "quality": 0.423,
+        "cost": 0.978,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 6,
+        "quality": 0.2448,
+        "cost": 0.889,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 7,
+        "quality": 0.86,
+        "cost": 0.432,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 8,
+        "quality": 0.4649,
+        "cost": 0.709,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 9,
+        "quality": 0.6034,
+        "cost": 0.949,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 10,
+        "quality": 0.7661,
+        "cost": 0.331,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 11,
+        "quality": 0.3592,
+        "cost": 0.748,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 12,
+        "quality": 0.791,
+        "cost": 0.369,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 13,
+        "quality": 0.4521,
+        "cost": 0.567,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 14,
+        "quality": 0.3346,
+        "cost": 0.668,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 15,
+        "quality": 0.3298,
+        "cost": 0.238,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 16,
+        "quality": 0.1346,
+        "cost": 0.251,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 17,
+        "quality": 0.4195,
+        "cost": 0.889,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 18,
+        "quality": 0.0558,
+        "cost": 0.413,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 19,
+        "quality": 0.6122,
+        "cost": 0.963,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 20,
+        "quality": 0.2191,
+        "cost": 0.439,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 21,
+        "quality": 0.7753,
+        "cost": 0.632,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 22,
+        "quality": 0.9431,
+        "cost": 0.903,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 23,
+        "quality": 0.1851,
+        "cost": 0.808,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 24,
+        "quality": 0.6223,
+        "cost": 0.539,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 25,
+        "quality": 0.2224,
+        "cost": 0.449,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 26,
+        "quality": 0.7192,
+        "cost": 0.47,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 27,
+        "quality": 0.7067,
+        "cost": 0.705,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 28,
+        "quality": 0.4931,
+        "cost": 0.371,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 29,
+        "quality": 0.2359,
+        "cost": 0.828,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 30,
+        "quality": 0.2605,
+        "cost": 0.783,
+        "attacker": false,
+        "sybil_of": null
+      },
+      {
+        "uid": 31,
+        "quality": 0.8311,
+        "cost": 0.471,
+        "attacker": false,
+        "sybil_of": null
+      }
+    ],
+    "validators": [
+      {
+        "uid": 0,
+        "stake": 0.12356266362239196,
+        "attacker": true,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 1,
+        "stake": 0.03530384777908627,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 2,
+        "stake": 0.06086509541099782,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 3,
+        "stake": 0.04235719706577837,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 4,
+        "stake": 0.0738726760335331,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 5,
+        "stake": 0.11454412058504547,
+        "attacker": true,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 6,
+        "stake": 0.0678132731367199,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 7,
+        "stake": 0.061096153674806974,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 8,
+        "stake": 0.01878181949229563,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 9,
+        "stake": 0.063120752211153,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 10,
+        "stake": 0.08792788605779453,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 11,
+        "stake": 0.03844602304792275,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 12,
+        "stake": 0.08475327041009863,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 13,
+        "stake": 0.019294293273219517,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 14,
+        "stake": 0.0709467593960387,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      },
+      {
+        "uid": 15,
+        "stake": 0.0373141688031174,
+        "attacker": false,
+        "lazy": false,
+        "copier": false
+      }
+    ]
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "attacker_miner_share": 0.007419,
+      "attacker_validator_dividend": 0.055183,
+      "fairness_corr_quality_reward": 0.9954,
+      "reward_gini": 0.3323,
+      "mean_trust": 0.8426
+    },
+    {
+      "epoch": 1,
+      "attacker_miner_share": 0.007969,
+      "attacker_validator_dividend": 0.05636,
+      "fairness_corr_quality_reward": 0.9921,
+      "reward_gini": 0.3519,
+      "mean_trust": 0.8151
+    },
+    {
+      "epoch": 2,
+      "attacker_miner_share": 0.005704,
+      "attacker_validator_dividend": 0.05511,
+      "fairness_corr_quality_reward": 0.9949,
+      "reward_gini": 0.3486,
+      "mean_trust": 0.8283
+    },
+    {
+      "epoch": 3,
+      "attacker_miner_share": 0.006781,
+      "attacker_validator_dividend": 0.055312,
+      "fairness_corr_quality_reward": 0.9947,
+      "reward_gini": 0.3465,
+      "mean_trust": 0.8317
+    },
+    {
+      "epoch": 4,
+      "attacker_miner_share": 0.005798,
+      "attacker_validator_dividend": 0.055092,
+      "fairness_corr_quality_reward": 0.995,
+      "reward_gini": 0.3435,
+      "mean_trust": 0.8213
+    },
+    {
+      "epoch": 5,
+      "attacker_miner_share": 0.005648,
+      "attacker_validator_dividend": 0.054789,
+      "fairness_corr_quality_reward": 0.9975,
+      "reward_gini": 0.3363,
+      "mean_trust": 0.8404
+    },
+    {
+      "epoch": 6,
+      "attacker_miner_share": 0.008345,
+      "attacker_validator_dividend": 0.055906,
+      "fairness_corr_quality_reward": 0.9946,
+      "reward_gini": 0.341,
+      "mean_trust": 0.8342
+    },
+    {
+      "epoch": 7,
+      "attacker_miner_share": 0.006054,
+      "attacker_validator_dividend": 0.054893,
+      "fairness_corr_quality_reward": 0.9955,
+      "reward_gini": 0.3465,
+      "mean_trust": 0.8335
+    },
+    {
+      "epoch": 8,
+      "attacker_miner_share": 0.006944,
+      "attacker_validator_dividend": 0.055231,
+      "fairness_corr_quality_reward": 0.995,
+      "reward_gini": 0.3346,
+      "mean_trust": 0.8461
+    },
+    {
+      "epoch": 9,
+      "attacker_miner_share": 0.007797,
+      "attacker_validator_dividend": 0.054876,
+      "fairness_corr_quality_reward": 0.9958,
+      "reward_gini": 0.3313,
+      "mean_trust": 0.8481
+    },
+    {
+      "epoch": 10,
+      "attacker_miner_share": 0.003919,
+      "attacker_validator_dividend": 0.05432,
+      "fairness_corr_quality_reward": 0.9957,
+      "reward_gini": 0.3469,
+      "mean_trust": 0.8386
+    },
+    {
+      "epoch": 11,
+      "attacker_miner_share": 0.007822,
+      "attacker_validator_dividend": 0.055722,
+      "fairness_corr_quality_reward": 0.9937,
+      "reward_gini": 0.3309,
+      "mean_trust": 0.8306
+    },
+    {
+      "epoch": 12,
+      "attacker_miner_share": 0.006891,
+      "attacker_validator_dividend": 0.054909,
+      "fairness_corr_quality_reward": 0.9958,
+      "reward_gini": 0.3389,
+      "mean_trust": 0.839
+    },
+    {
+      "epoch": 13,
+      "attacker_miner_share": 0.008578,
+      "attacker_validator_dividend": 0.056024,
+      "fairness_corr_quality_reward": 0.9949,
+      "reward_gini": 0.3429,
+      "mean_trust": 0.8255
+    },
+    {
+      "epoch": 14,
+      "attacker_miner_share": 0.007622,
+      "attacker_validator_dividend": 0.055579,
+      "fairness_corr_quality_reward": 0.996,
+      "reward_gini": 0.3424,
+      "mean_trust": 0.8326
+    },
+    {
+      "epoch": 15,
+      "attacker_miner_share": 0.009283,
+      "attacker_validator_dividend": 0.056051,
+      "fairness_corr_quality_reward": 0.9939,
+      "reward_gini": 0.3413,
+      "mean_trust": 0.8442
+    },
+    {
+      "epoch": 16,
+      "attacker_miner_share": 0.007083,
+      "attacker_validator_dividend": 0.055654,
+      "fairness_corr_quality_reward": 0.9962,
+      "reward_gini": 0.3447,
+      "mean_trust": 0.8252
+    },
+    {
+      "epoch": 17,
+      "attacker_miner_share": 0.009328,
+      "attacker_validator_dividend": 0.056666,
+      "fairness_corr_quality_reward": 0.9942,
+      "reward_gini": 0.3547,
+      "mean_trust": 0.8136
+    },
+    {
+      "epoch": 18,
+      "attacker_miner_share": 0.005151,
+      "attacker_validator_dividend": 0.05533,
+      "fairness_corr_quality_reward": 0.9952,
+      "reward_gini": 0.3423,
+      "mean_trust": 0.833
+    },
+    {
+      "epoch": 19,
+      "attacker_miner_share": 0.009392,
+      "attacker_validator_dividend": 0.056451,
+      "fairness_corr_quality_reward": 0.9935,
+      "reward_gini": 0.3436,
+      "mean_trust": 0.8335
+    },
+    {
+      "epoch": 20,
+      "attacker_miner_share": 0.00498,
+      "attacker_validator_dividend": 0.054488,
+      "fairness_corr_quality_reward": 0.9971,
+      "reward_gini": 0.3455,
+      "mean_trust": 0.8396
+    },
+    {
+      "epoch": 21,
+      "attacker_miner_share": 0.00763,
+      "attacker_validator_dividend": 0.055522,
+      "fairness_corr_quality_reward": 0.9949,
+      "reward_gini": 0.3459,
+      "mean_trust": 0.8374
+    },
+    {
+      "epoch": 22,
+      "attacker_miner_share": 0.009192,
+      "attacker_validator_dividend": 0.056256,
+      "fairness_corr_quality_reward": 0.9921,
+      "reward_gini": 0.3373,
+      "mean_trust": 0.8273
+    },
+    {
+      "epoch": 23,
+      "attacker_miner_share": 0.005576,
+      "attacker_validator_dividend": 0.054714,
+      "fairness_corr_quality_reward": 0.9955,
+      "reward_gini": 0.3439,
+      "mean_trust": 0.8371
+    }
+  ],
+  "final": {
+    "incentive": [
+      0.005576,
+      0.042138,
+      0.005479,
+      0.062306,
+      0.04886,
+      0.02723,
+      0.010411,
+      0.057004,
+      0.030513,
+      0.0419,
+      0.052253,
+      0.024759,
+      0.052955,
+      0.029975,
+      0.022157,
+      0.023226,
+      0.004826,
+      0.026967,
+      0.002091,
+      0.03862,
+      0.011502,
+      0.052717,
+      0.063314,
+      0.009821,
+      0.039878,
+      0.011406,
+      0.047243,
+      0.042747,
+      0.029703,
+      0.011352,
+      0.014152,
+      0.05692
+    ],
+    "consensus": [
+      0.005367,
+      0.038647,
+      0.006049,
+      0.057126,
+      0.045327,
+      0.025126,
+      0.010366,
+      0.052286,
+      0.029239,
+      0.038722,
+      0.049387,
+      0.023967,
+      0.049135,
+      0.028134,
+      0.021026,
+      0.022297,
+      0.004892,
+      0.025198,
+      0.002271,
+      0.035367,
+      0.011278,
+      0.049041,
+      0.058031,
+      0.009945,
+      0.037527,
+      0.011802,
+      0.044313,
+      0.039382,
+      0.027945,
+      0.010738,
+      0.013447,
+      0.052335
+    ],
+    "trust": [
+      0.0224,
+      0.9256,
+      0.692,
+      0.953,
+      0.9443,
+      0.9095,
+      0.7591,
+      0.9431,
+      0.8956,
+      0.949,
+      0.9717,
+      0.9132,
+      0.9475,
+      0.9291,
+      0.9046,
+      0.8562,
+      0.6154,
+      0.8894,
+      0.3968,
+      0.865,
+      0.7487,
+      0.9724,
+      0.9458,
+      0.8037,
+      0.9324,
+      0.8044,
+      0.9431,
+      0.9116,
+      0.8472,
+      0.7954,
+      0.8577,
+      0.9425
+    ],
+    "dividends": [
+      0.028393,
+      0.043765,
+      0.075685,
+      0.052422,
+      0.092217,
+      0.026321,
+      0.084769,
+      0.075006,
+      0.023055,
+      0.078605,
+      0.106503,
+      0.04886,
+      0.107248,
+      0.02383,
+      0.087027,
+      0.046294
+    ]
+  },
+  "attacker_uplift": {
+    "baseline_share": 0.003615,
+    "scenario_share": 0.005576,
+    "uplift_x": 1.543
+  },
+  "flags": [
+    {
+      "type": "out_of_consensus_excess",
+      "validator": 0,
+      "excess": 0.7584,
+      "severity": "high"
+    },
+    {
+      "type": "out_of_consensus_excess",
+      "validator": 5,
+      "excess": 0.7584,
+      "severity": "high"
+    },
+    {
+      "type": "near_identical_weight_vectors",
+      "validators": [
+        0,
+        5
+      ],
+      "similarity": 1.0,
+      "severity": "medium"
+    }
+  ],
+  "verdict": "ATTACK CONTAINED"
+}
